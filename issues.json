@@ -1,5 +1,17 @@
 [
  {
+  "week": "2026-W48",
+  "issue_number": 48,
+  "date_line": "Monday 30 November 2026",
+  "week_range": "23–29 November 2026",
+  "date": "2026-11-30",
+  "headline": "Unique Games Conjecture proved, note says",
+  "standfirst": "An ECCC note by Moshkovitz sets out a proof, credited to OpenAI, of Khot's Unique Games Conjecture: for equations <span class=\"math\">\\(x_i - x_j = c_{ij}\\)</span> over a large enough finite field, it is <span class=\"math\">\\(\\mathrm{NP}\\)</span>-hard to tell systems that are <span class=\"math\">\\((1-\\delta)\\)</span>-satisfiable from systems that are at most <span class=\"math\">\\(\\epsilon\\)</span>-satisfiable.",
+  "n_papers": 159,
+  "pdf": "complexity-chronicles-2026-W48.pdf",
+  "rfc822": "Mon, 30 Nov 2026 08:00:00 +0000"
+ },
+ {
   "week": "2026-W47",
   "issue_number": 47,
   "date_line": "Monday 23 November 2026",

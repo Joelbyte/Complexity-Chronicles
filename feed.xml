@@ -7,6 +7,12 @@
 <description>All the news that's fit to reduce</description>
 <language>en</language>
 <item>
+<title>No. 48: Unique Games Conjecture proved, note says</title>
+<link>https://joelbyte.github.io/Complexity-Chronicles/issues/2026-W48/</link>
+<guid isPermaLink="true">https://joelbyte.github.io/Complexity-Chronicles/issues/2026-W48/</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<description>An ECCC note by Moshkovitz sets out a proof, credited to OpenAI, of Khot's Unique Games Conjecture: for equations <span class="math">\(x_i - x_j = c_{ij}\)</span> over a large enough finite field, it is <span class="math">\(\mathrm{NP}\)</span>-hard to tell systems that are <span class="math">\((1-\delta)\)</span>-satisfiable from systems that are at most <span class="math">\(\epsilon\)</span>-satisfiable.</description>
+</item>
+<item>
 <title>Special No. 1: One drop claims VP≠VNP and Smale's ninth</title>
 <link>https://joelbyte.github.io/Complexity-Chronicles/specials/special-2026-11-25-openai-math/</link>
 <guid isPermaLink="true">https://joelbyte.github.io/Complexity-Chronicles/specials/special-2026-11-25-openai-math/</guid><pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
