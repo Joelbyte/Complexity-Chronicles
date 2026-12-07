@@ -5,9 +5,9 @@
   "date_line": "Monday 7 December 2026",
   "week_range": "30 November – 6 December 2026",
   "date": "2026-12-07",
-  "headline": "Riemann proof checked, not yet understood",
-  "standfirst": "Status confirmed: independent proof checkers accept the 17.4-million-line Lean proof of the Riemann Hypothesis and GRH that Alpöge says he found working with Claude, but the Clay Institute has made no prize decision, and press reports say no one yet fully understands the proof.",
-  "n_papers": 148,
+  "headline": "Nisan's 1989 cube bound falls",
+  "standfirst": "Kothari proves that every total Boolean function satisfies <span class=\"math\">\\(D(f)=O(R(f)^{2.943})\\)</span>, improving Nisan's 1989 bound <span class=\"math\">\\(D(f)=O(R(f)^3)\\)</span>, by way of a new degree bound <span class=\"math\">\\(\\deg(f)=O(R(f)^{1.943})\\)</span>.",
+  "n_papers": 146,
   "pdf": "complexity-chronicles-2026-W49.pdf",
   "rfc822": "Mon, 07 Dec 2026 08:00:00 +0000"
  },

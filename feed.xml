@@ -7,10 +7,10 @@
 <description>All the news that's fit to reduce</description>
 <language>en</language>
 <item>
-<title>No. 49: Riemann proof checked, not yet understood</title>
+<title>No. 49: Nisan's 1989 cube bound falls</title>
 <link>https://joelbyte.github.io/Complexity-Chronicles/issues/2026-W49/</link>
 <guid isPermaLink="true">https://joelbyte.github.io/Complexity-Chronicles/issues/2026-W49/</guid><pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-<description>Status confirmed: independent proof checkers accept the 17.4-million-line Lean proof of the Riemann Hypothesis and GRH that Alpöge says he found working with Claude, but the Clay Institute has made no prize decision, and press reports say no one yet fully understands the proof.</description>
+<description>Kothari proves that every total Boolean function satisfies <span class="math">\(D(f)=O(R(f)^{2.943})\)</span>, improving Nisan's 1989 bound <span class="math">\(D(f)=O(R(f)^3)\)</span>, by way of a new degree bound <span class="math">\(\deg(f)=O(R(f)^{1.943})\)</span>.</description>
 </item>
 <item>
 <title>No. 48: Unique Games Conjecture proved, note says</title>
