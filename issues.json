@@ -1,5 +1,17 @@
 [
  {
+  "week": "2026-W50",
+  "issue_number": 50,
+  "date_line": "Monday 14 December 2026",
+  "week_range": "7–13 December 2026",
+  "date": "2026-12-14",
+  "headline": "Yang–Mills built in Lean; mass gap untouched",
+  "standfirst": "OpenAI says its models produced a Lean-checked existence proof for four-dimensional quantum Yang–Mills theory; a committee led by David Gross confirms the code checks and constructs a Wightman-axiom theory as a scaling limit of lattice gauge theory, but says neither uniqueness of the infinite-volume limit nor a mass gap is proved, and the claim's status is disputed.",
+  "n_papers": 196,
+  "pdf": "complexity-chronicles-2026-W50.pdf",
+  "rfc822": "Mon, 14 Dec 2026 08:00:00 +0000"
+ },
+ {
   "week": "2026-W49",
   "issue_number": 49,
   "date_line": "Monday 7 December 2026",

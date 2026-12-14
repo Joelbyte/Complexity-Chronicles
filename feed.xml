@@ -7,6 +7,12 @@
 <description>All the news that's fit to reduce</description>
 <language>en</language>
 <item>
+<title>No. 50: Yang–Mills built in Lean; mass gap untouched</title>
+<link>https://joelbyte.github.io/Complexity-Chronicles/issues/2026-W50/</link>
+<guid isPermaLink="true">https://joelbyte.github.io/Complexity-Chronicles/issues/2026-W50/</guid><pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>OpenAI says its models produced a Lean-checked existence proof for four-dimensional quantum Yang–Mills theory; a committee led by David Gross confirms the code checks and constructs a Wightman-axiom theory as a scaling limit of lattice gauge theory, but says neither uniqueness of the infinite-volume limit nor a mass gap is proved, and the claim's status is disputed.</description>
+</item>
+<item>
 <title>No. 49: Nisan's 1989 cube bound falls</title>
 <link>https://joelbyte.github.io/Complexity-Chronicles/issues/2026-W49/</link>
 <guid isPermaLink="true">https://joelbyte.github.io/Complexity-Chronicles/issues/2026-W49/</guid><pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
